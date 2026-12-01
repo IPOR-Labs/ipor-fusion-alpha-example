@@ -8,6 +8,8 @@ class AlphaBot:
     WSTETH_ADDRESS = Web3.to_checksum_address(
         "0xc1CBa3fCea344f92D9239c08C0568f6F2F0ee452"
     )
+    # Must be a fuse registered on the target vault, or execute() reverts.
+    # Do not swap it for the Fuse Whitelist's current one alone (IL-9824).
     BASE_AAVE_V3_SUPPLY_FUSE = Web3.to_checksum_address(
         "0x44dcb8a4c40fa9941d99f409b2948fe91b6c15d5"
     )
